@@ -29,6 +29,17 @@ If you use M3N-VC dataset in your work, please cite
 
 ## Dataset Overview
 
+**Instrumentation**
+- Raspberry Shake RS4D-9-4.13 and RS1D-10-4.18
+  - Compute:
+    - Raspberry Pi 4 Model B Rev 1.5
+    - Raspberry Pi 4 Model B Rev 1.4
+    - Raspberry Pi 4 Model B Rev 1.1
+  - Geophone: Racotech RGI-20DX (factory calibrated)
+- ReSpeaker USB Mic Array (factory calibrated)
+- GPS module: GPS Antenna (SKU: SEN-SAC-ANT-1) for time sync only
+- Vehicle location tracked by mobile phone GPS
+
 - Modalities
   - Microphone (1.6 kHz)
   - Geophone (200 Hz)
@@ -42,6 +53,9 @@ If you use M3N-VC dataset in your work, please cite
 - Nodes per Scene: 6–8 nodes equipped with both sensors
 - Synchronization: All nodes are GPS time-synchronized
 - Labels: Ground truth vehicle type and timestamp annotations
+
+**Subset ID format**: Each subset ID is generated as <location><day>,
+where <location> is a fixed location identifier and <day> is the day-of-month component of the data collection date (01–31).
 
 | ID  | Terrain          | Weather | Targets    | # Nodes | Length | Scenario                        |
 |-----|------------------|---------|------------|---------|--------|---------------------------------|
