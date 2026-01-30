@@ -55,8 +55,8 @@ If you use M3N-VC dataset in your work, please cite
 - Synchronization: All nodes are GPS time-synchronized
 - Labels: Ground truth vehicle type and timestamp annotations
 
-**Subset ID format**: Each subset ID is generated as <location><day>,
-where <location> is a fixed location identifier and <day> is the day-of-month component of the data collection date (01–31).
+**Subset ID format**: Each subset ID is generated as `<location><day>`,
+where `<location>` is a fixed location identifier and `<day>` is the day-of-month component of the data collection date (01–31).
 
 | ID  | Terrain          | Weather | Targets    | # Nodes | Length | Scenario                        |
 |-----|------------------|---------|------------|---------|--------|---------------------------------|
