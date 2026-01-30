@@ -40,6 +40,7 @@ If you use M3N-VC dataset in your work, please cite
 - GPS module: GPS Antenna (SKU: SEN-SAC-ANT-1) for time sync only
 - Vehicle location tracked by mobile phone GPS
 
+**Data Description**
 - Modalities
   - Microphone (1.6 kHz)
   - Geophone (200 Hz)
